@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	github.com/pulumi/pulumi-azure-native-sdk/containerinstance/v3 v3.32.0
 	github.com/pulumi/pulumi-azure-native-sdk/resources/v3 v3.32.0
-	github.com/pulumi/pulumi/sdk/v3 v3.277.0
+	github.com/pulumi/pulumi/sdk/v3 v3.278.0
 )
 
 require (
