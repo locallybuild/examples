@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/pulumi/pulumi-azure/sdk/v6 v6.40.2
-	github.com/pulumi/pulumi/sdk/v3 v3.277.0
+	github.com/pulumi/pulumi/sdk/v3 v3.278.0
 )
 
 require (
